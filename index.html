@@ -19,13 +19,13 @@
 
     <p>
       This page has my short lesson on stacks and queues for CS698.
+      Watch the video and use the notes as a handout.
     </p>
 
     <h2>Video</h2>
-    <!-- After you upload to YouTube, replace VIDEO_ID below -->
     <iframe
       width="640" height="360"
-      src="https://www.youtube.com/embed/VIDEO_ID"
+      src="https://www.youtube.com/embed/MvG408PVXH8"
       title="Stacks and Queues teaching video"
       frameborder="0"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -33,7 +33,8 @@
     </iframe>
 
     <h2>Lesson notes</h2>
-    <p>What you will learn:</p>
+
+    <h3>What you will learn</h3>
     <ul>
       <li>What a stack is and how it works.</li>
       <li>What a queue is and how it works.</li>
@@ -41,28 +42,105 @@
       <li>Where stacks and queues show up in code.</li>
     </ul>
 
-    <h3>Stacks</h3>
+    <h3>1. Why order matters</h3>
     <p>
-      A stack is like a pile of plates. You add new plates on the top and
-      you always take the top plate first. In code we say <strong>push</strong>
-      to add and <strong>pop</strong> to remove.
+      Many programs work with a bunch of items. The tricky part is not only storing
+      the items. The tricky part is choosing which item to use next.
     </p>
-    <p><strong>Rule:</strong> last in, first out.</p>
-
-    <h3>Queues</h3>
     <p>
-      A queue is like a line at a coffee shop. New people join at the back and
-      the person at the front is served first. In code we say
-      <strong>enqueue</strong> to add and <strong>dequeue</strong> to remove.
+      Stacks and queues are two small tools that control this order. They are simple,
+      but they appear in many real systems.
     </p>
-    <p><strong>Rule:</strong> first in, first out.</p>
 
-    <h3>Practice</h3>
+    <h3>2. Stacks</h3>
+    <p>
+      A stack is like a pile of plates. You add new plates on the top.
+      When you take a plate, you take the top plate. You never grab a plate
+      from the middle.
+    </p>
+    <p>In code we use these words:</p>
+    <ul>
+      <li><strong>push</strong>: add a new item on the top of the stack.</li>
+      <li><strong>pop</strong>: remove the item on the top and return it.</li>
+      <li><strong>peek</strong> or <strong>top</strong>: look at the item on the top without removing it.</li>
+    </ul>
+    <p><strong>Stack rule: last in, first out.</strong></p>
+
+    <h4>Stack example</h4>
+    <p>Start with an empty stack.</p>
+    <ol>
+      <li>Push 1 → stack is [1].</li>
+      <li>Push 2 → stack is [1, 2].</li>
+      <li>Push 3 → stack is [1, 2, 3].</li>
+      <li>Pop → returns 3, stack becomes [1, 2].</li>
+      <li>Pop → returns 2, stack becomes [1].</li>
+    </ol>
+    <p>The items come out in this order: 3, then 2, then 1.</p>
+
+    <h4>Where stacks show up</h4>
+    <ul>
+      <li>Undo and redo in text editors.</li>
+      <li>Back button in web browsers.</li>
+      <li>Function calls on the call stack in many languages.</li>
+    </ul>
+
+    <h3>3. Queues</h3>
+    <p>
+      A queue is like a line at a coffee shop. New people join at the back.
+      The person at the front gets served first.
+    </p>
+    <p>In code we use these words:</p>
+    <ul>
+      <li><strong>enqueue</strong>: add a new item at the back of the queue.</li>
+      <li><strong>dequeue</strong>: remove the item at the front and return it.</li>
+    </ul>
+    <p><strong>Queue rule: first in, first out.</strong></p>
+
+    <h4>Queue example</h4>
+    <p>Start with an empty queue.</p>
+    <ol>
+      <li>Enqueue 5 → queue is [5].</li>
+      <li>Enqueue 6 → queue is [5, 6].</li>
+      <li>Enqueue 7 → queue is [5, 6, 7].</li>
+      <li>Dequeue → returns 5, queue becomes [6, 7].</li>
+      <li>Dequeue → returns 6, queue becomes [7].</li>
+    </ol>
+    <p>The items come out in this order: 5, then 6, then 7.</p>
+
+    <h4>Where queues show up</h4>
+    <ul>
+      <li>Print jobs waiting for the printer.</li>
+      <li>Tasks waiting for a worker thread.</li>
+      <li>Network packets waiting to be processed.</li>
+    </ul>
+
+    <h3>4. Stacks and queues side by side</h3>
+    <ul>
+      <li><strong>Stack</strong> – last in, first out, feels like a pile of dishes.</li>
+      <li><strong>Queue</strong> – first in, first out, feels like a line of people.</li>
+    </ul>
+    <p>
+      In both cases we store items, but the rule for who comes out next is different.
+      That small rule change gives very different behavior in programs.
+    </p>
+
+    <h3>5. Practice questions</h3>
     <ol>
       <li>Stack: push A, then B, then C. In what order do they pop out?</li>
       <li>Queue: enqueue A, then B, then C. In what order do they come out?</li>
+      <li>Think of one more real life example of a stack.</li>
+      <li>Think of one more real life example of a queue.</li>
     </ol>
 
-    <p><em>Answer: stack → C, B, A. Queue → A, B, C.</em></p>
+    <p><em>Answer sketch: stack → C, B, A. Queue → A, B, C.</em></p>
+
+    <h3>6. Key ideas</h3>
+    <ul>
+      <li>Stacks and queues are simple ways to control order.</li>
+      <li>Stacks use last in, first out.</li>
+      <li>Queues use first in, first out.</li>
+      <li>They appear in many real systems, not only in theory.</li>
+    </ul>
+
   </body>
 </html>
